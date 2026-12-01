@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+bin/*
+
+# Object files
+*.o
+*.obj
+
+# Libraries generated during development
+*.so
+*.dll
+*.dylib
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
