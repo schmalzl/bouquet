@@ -35,6 +35,10 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 
 <div align="center">
 
+| [The Pitch](#the-pitch) - [Features](#features) - [Getting Started](#getting-started) - [How it works](#how-it-works) - [Demo](#demo) - [The Goal](#the-goal) |
+:----------------------------------------------------------: |
+| [Releases & Changelogs](#releases--changelogs) - [Documentation](#documentation) -[Statistics](#statistics) - [Support & FAQ](#support--faq) - [Gallery](#gallery) - [Credits](#credits) - [License](#license)
+
 ### The Pitch
 ### Features
 ### Getting Started
