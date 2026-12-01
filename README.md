@@ -9,7 +9,6 @@
 ![License](https://img.shields.io/badge/License-MIT-inactive?style=flat-square)
 ![status](https://img.shields.io/badge/status-early%20alpha-yellow?style=flat-square)
 <br>
-![Standard](https://img.shields.io/badge/Standard-j26-inactive?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-0.1.0-informational?style=flat-square)
 ![built without](https://img.shields.io/badge/built%20without-AI-lightgrey?style=flat-square)
 
