@@ -49,7 +49,13 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 </div>
 
 ### Credits
+Developed and published by Kian Schmalzl on GitHub.
 
+"I hated creating complex games in AAA game engines, no matter if it had a complex story, dialogues or a point and click mechanic. Scripts everywhere made it a mess quickly. To solve this problem, I created an engine that handles the boilerplate mechanisms in the background so developers can focus on actually creating games fast."
+
+Embeds raylib rendering library by Ramon Santamaria (zlib license).
+<br>Embeds rlImGui backend for raylib by Jeffery Myers (zlib license).
+<br>Embeds rini file reader by Ramon Santamaria (zlib license).
 
 ### License
 The bouquet editor and runtime are licensed under the MIT License. See [LICENSE.txt](./LICENSE.txt) for more information.
