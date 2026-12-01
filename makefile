@@ -1,6 +1,6 @@
 
 # Bouquet Game Engine
-# Build system 1.1 - GNU Make
+# Build system 1.2 - GNU Make
 # Copyright (c) 2026 Kian Schmalzl.
 
 .DEFAULT_GOAL := all
@@ -33,7 +33,9 @@ PLATFORM_LIBS := \
 	-framework IOKit \
 	-framework Cocoa \
 	-framework GLUT \
-	-framework OpenGL
+	-framework OpenGL \
+	-framework Metal \
+	-framework QuartzCore
 
 else ifeq ($(PLATFORM),win)
 
@@ -108,21 +110,46 @@ VENDOR_LIBS := $(sort \
 	$(SHARED_VENDOR_LIBS) \
 	$(PLATFORM_VENDOR_LIBS))
 
+
 # ------------------------------------------------------------
 # Project sources and objects
 # ------------------------------------------------------------
 
-# Only the selected project's sources and shared sources.
+# Sources belonging to the selected project and shared folders.
 PROJECT_SOURCES := $(shell \
 	find src/$(PROJECT) -type f -name '*.cpp' 2>/dev/null; \
 	for dir in $(SHARED_DIRS); do \
 		find $$dir -type f -name '*.cpp' 2>/dev/null; \
 	done | sort)
 
-# Keep objects separate by platform and project.
-PROJECT_OBJECTS := $(patsubst src/%.cpp,bin/$(PLATFORM)/obj/$(PROJECT)/%.o,$(PROJECT_SOURCES))
+# Dear ImGui and rlImGui are engine-only dependencies.
+ifeq ($(PROJECT),engine)
+
+IMGUI_DIR := vendor/rlImGui/imgui
+
+PROJECT_VENDOR_SOURCES := \
+	vendor/rlImGui/rlImGui.cpp \
+	$(IMGUI_DIR)/imgui.cpp \
+	$(IMGUI_DIR)/imgui_draw.cpp \
+	$(IMGUI_DIR)/imgui_tables.cpp \
+	$(IMGUI_DIR)/imgui_widgets.cpp
+
+else
+
+PROJECT_VENDOR_SOURCES :=
+
+endif
+
+# Combine project and vendor source files.
+ALL_PROJECT_SOURCES := \
+	$(PROJECT_SOURCES) \
+	$(PROJECT_VENDOR_SOURCES)
+
+# Preserve source directory structure inside the object directory.
+PROJECT_OBJECTS := $(patsubst %.cpp,bin/$(PLATFORM)/obj/$(PROJECT)/%.o,$(ALL_PROJECT_SOURCES))
 
 PROJECT_EXECUTABLE := bin/$(PLATFORM)/$(PROJECT)$(EXE_EXT)
+
 
 # ------------------------------------------------------------
 # Build rules
@@ -187,7 +214,7 @@ _build-project:
 	@echo "Error: specify PROJECT=engine or PROJECT=runtime."
 	@exit 1
 
-else ifeq ($(strip $(PROJECT_SOURCES)),)
+else ifeq ($(strip $(ALL_PROJECT_SOURCES)),)
 
 _build-project:
 	@echo "Error: no C++ source files found for $(PROJECT)."
@@ -208,13 +235,15 @@ $(PROJECT_EXECUTABLE): $(PROJECT_OBJECTS) $(VENDOR_LIBS)
 		$(PLATFORM_LIBS) \
 		$(LDLIBS)
 
-# Compile C++ source files.
-bin/$(PLATFORM)/obj/$(PROJECT)/%.o: src/%.cpp
+
+# Compile project, shared and selected vendor source files.
+bin/$(PLATFORM)/obj/$(PROJECT)/%.o: %.cpp
 	@mkdir -p $(dir $@)
 	$(CXX) $(CXXFLAGS_COMMON) $(CXXFLAGS) \
 		$(INCLUDE_FLAGS) \
 		-MMD -MP \
 		-c $< -o $@
+
 
 # Automatically include generated dependency files.
 -include $(PROJECT_OBJECTS:.o=.d)
