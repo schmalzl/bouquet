@@ -15,16 +15,15 @@
 <table style="border: none; border-collapse: collapse;">
 <tr>
 <td width="45%" align="center" valign="middle" style="border: none;">
-<img src="./docs/assets/logo_static1.png" width="100%" alt="Bouquet Engine">
+<img src="./docs/assets/logo_static1.png" width="75%" alt="Bouquet Engine">
 </td>
 <td width="55%" valign="middle" style="border: none;">
 
 
-**An open-source game engine written in C++, designed to provide a lightweight, modular and cross-platform foundation for game development.**
+**An open-source game engine written in C++, designed to provide a lightweight, modular and cross-platform foundation for game development focusing on point & click navigation, complex simulation and storytelling.**
 
-Some text.
 
-Rather than relying on existing commercial engines, Bouquet aims to provide its own framework for rendering, input handling, resource management and other essential systems required to develop games.
+Bouquet is designed to provide a comprehensive set of built-in systems, including navigation, inventory management and background processing. These implementations are integrated directly into the engine, allowing developers to focus on game-specific functionality rather than repeatedly developing foundational systems from scratch.
 
 </td>
 </tr>
