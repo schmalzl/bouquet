@@ -33,7 +33,10 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 </tr>
 </table>
 
+<div align="center">
+
 ### The Pitch
+### Features
 ### Getting Started
 ### How it works
 ### The Goal
@@ -42,5 +45,13 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 ### Statistics
 ### Support & FAQ
 ### Gallery
+
+</div>
+
 ### Credits
+
+
 ### License
+The bouquet editor and runtime are licensed under the MIT License. See [LICENSE.txt](./LICENSE.txt) for more information.
+<br>
+bouquet uses several internal libraries for rendering, file-reading, editor-ui and window management. All those libraries are embedded into the project and available in the [vendor](./vendor/) folder. See credits for more information about the licensing of external tools.
