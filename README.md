@@ -1,11 +1,4 @@
-<table style="border: none; border-collapse: collapse;">
-<tr>
-<td width="45%" align="center" valign="middle" style="border: none;">
-<img src="./docs/assets/logo_static1.png" width="100%" alt="Bouquet Engine">
-</td>
-<td width="55%" valign="middle" style="border: none;">
-
-# bouquet
+<h1 align="center">bouquet</h1>
 
 <center><b><i>"The reasonable man adapts himself to the world: the unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man."</i></b></center> <a href="https://de.wikipedia.org/wiki/George_Bernard_Shaw">-George Bernard Shaw</a>
 
@@ -19,6 +12,20 @@
 ![Standard](https://img.shields.io/badge/Standard-j26-inactive?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-0.1.0-informational?style=flat-square)
 ![built without](https://img.shields.io/badge/built%20without-AI-lightgrey?style=flat-square)
+
+<table style="border: none; border-collapse: collapse;">
+<tr>
+<td width="45%" align="center" valign="middle" style="border: none;">
+<img src="./docs/assets/logo_static1.png" width="100%" alt="Bouquet Engine">
+</td>
+<td width="55%" valign="middle" style="border: none;">
+
+
+**An open-source game engine written in C++, designed to provide a lightweight, modular and cross-platform foundation for game development.**
+
+Some text.
+
+Rather than relying on existing commercial engines, Bouquet aims to provide its own framework for rendering, input handling, resource management and other essential systems required to develop games.
 
 </td>
 </tr>
