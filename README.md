@@ -5,7 +5,6 @@
 <br>
 
 <p align="center">
-
 ![Built with](https://img.shields.io/badge/Built%20with-C%2B%2B20-informational?style=flat-square&logo=cplusplus)
 ![macOS · Windows · Linux](https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-support-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-inactive?style=flat-square)
