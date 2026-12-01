@@ -54,5 +54,4 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 ### License
 The bouquet editor and runtime are licensed under the MIT License. See [LICENSE.txt](./LICENSE.txt) for more information.
 
-<br>
 bouquet uses several internal libraries for rendering, file-reading, editor-ui and window management. All those libraries are embedded into the project and available in the [vendor](./vendor/) folder. See credits for more information about the licensing of external tools.
