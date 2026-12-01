@@ -15,7 +15,7 @@
 <table style="border: none; border-collapse: collapse;">
 <tr>
 <td width="45%" align="center" valign="middle" style="border: none;">
-<img src="./docs/assets/logo_static1.png" width="75%" alt="Bouquet Engine">
+<img src="./docs/assets/logo_static1.png" width="100%" alt="Bouquet Engine">
 </td>
 <td width="55%" valign="middle" style="border: none;">
 
