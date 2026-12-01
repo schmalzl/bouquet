@@ -5,6 +5,7 @@
 <br>
 
 <div align="center">
+
 ![Built with](https://img.shields.io/badge/Built%20with-C%2B%2B20-informational?style=flat-square&logo=cplusplus)
 ![macOS · Windows · Linux](https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-support-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-inactive?style=flat-square)
@@ -12,6 +13,7 @@
 <br>
 ![Version](https://img.shields.io/badge/Version-0.1.0-informational?style=flat-square)
 ![built without](https://img.shields.io/badge/built%20without-AI-lightgrey?style=flat-square)
+
 </div>
 
 <table style="border: none; border-collapse: collapse;">
