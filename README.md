@@ -14,6 +14,10 @@
 ![Version](https://img.shields.io/badge/Version-0.1.0-informational?style=flat-square)
 ![built without](https://img.shields.io/badge/built%20without-AI-lightgrey?style=flat-square)
 
+| [The Pitch](#the-pitch) - [Features](#features) - [Getting Started](#getting-started) - [How it works](#how-it-works) - [Demo](#demo) - [The Goal](#the-goal) |
+:----------------------------------------------------------: |
+| [Releases & Changelogs](#releases--changelogs) - [Documentation](#documentation) -[Statistics](#statistics) - [Support & FAQ](#support--faq) - [Gallery](#gallery) - [Credits](#credits) - [License](#license)
+
 </div>
 
 <table style="border: none; border-collapse: collapse;">
@@ -35,9 +39,6 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 
 <div align="center">
 
-| [The Pitch](#the-pitch) - [Features](#features) - [Getting Started](#getting-started) - [How it works](#how-it-works) - [Demo](#demo) - [The Goal](#the-goal) |
-:----------------------------------------------------------: |
-| [Releases & Changelogs](#releases--changelogs) - [Documentation](#documentation) -[Statistics](#statistics) - [Support & FAQ](#support--faq) - [Gallery](#gallery) - [Credits](#credits) - [License](#license)
 
 ### The Pitch
 ### Features
