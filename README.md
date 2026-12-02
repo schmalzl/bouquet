@@ -58,7 +58,7 @@ Also see [todo.txt](./docs/todo.txt) for more information about upcoming feature
 
 ### Documentation
 Reading the docs is a good way to keep yourself updated about the current feature-set of the bouquet engine and runtime. View the docs [here](./docs/docs.md).
-<sub>I will try to always keep the docs updated to the current version. Looking at the [Changelogs](./docs/changelog.txt) is also always a good a idea to keep yourself updated.</sub>
+<br><sub>I will try to always keep the docs updated to the current version. Looking at the [Changelogs](./docs/changelog.txt) is also always a good a idea to keep yourself updated.</sub>
 
 ### Statistics
 
