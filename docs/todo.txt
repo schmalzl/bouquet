@@ -1,0 +1,21 @@
+bouquet
+ISSUES & TODO LIST
+
+The list below consist mostly of ideas noted down before they are requested/discussed by users.
+It's mostly a bunch of personal notes, probably incomplete. Feel free to query if you have any questions.
+
+THIS LIST IS NOT WELL MAINTAINED. MOST OF MY WORK SITS ON MY PAPER DRAFTS AND NOTES.
+I will try my best to keep this list updated.
+
+
+- makefile: copy mac runtime to win folder and other way around on make all for end-user cross-platform support
+
+- build: custom build script for mac (with note why its only on mac) that runs make engine-mac make runtime-mac
+starts engine automatically.
+
+- ui: add imgui font
+- ui: finalize first styling version
+- ui: add a light mode
+- ui: add current project indicator
+- ui: add current version indicator
+- ui: add FPS counter (UI text via raylib probably)
