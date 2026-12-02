@@ -1,0 +1,28 @@
+bouquet
+ENGINE AND RUNTIME CHANGELOG
+
+This document holds the user-facing changelog that we also use in release notes.
+We generally fold multiple commits pertaining to the same topic as a single entry.
+
+RELEASE NOTES           https://github.com/schmalzl/bouquet/releases
+GETTING STARTED         https://github.com/schmalzl/bouquet#getting-started
+ISSUES & SUPPORT        https://github.com/schmalzl/bouquet/issues
+
+WHEN TO UPDATE?
+Keeping the bouquet engine and runtime updated is a good idea and recommended.
+Cloning the source from 'master' is usually safe.
+
+
+HOW TO UPDATE?
+Since bouquet comes both portable and as an installer on windows, you can either delete the folder or the app
+from system settings. See Releases tab on Github for new releases.
+When installing a new version, both engine and runtime will be updated, so no need to do that independently.
+
+
+
+VERSION 0.1.0 (Current WIP)
+Working towards a stable release.
+
+ENGINE:
+
+RUNTIME:
