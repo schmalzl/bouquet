@@ -70,7 +70,7 @@ For detailed and decorated runtime and engine statistics, view [statistics.txt](
 ### Support & FAQ
 New here? For first-time users and users having trouble installing and working with bouquet,
 <br>See: [Getting Started](#getting-started) and [docs.md](./docs/docs.md) for many tutorials and references.
-<br>See: Changes in [changelogs.txt](./docs/changelogs.txt)
+<br>See: Changes in [changelogs.txt](./docs/changelogs.txt).
 <br>See: [Issues](https://github.com/schmalzl/bouquet/issues) for open and closed issues other community members are having.
 
 ### Gallery
