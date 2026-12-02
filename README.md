@@ -86,6 +86,7 @@ Developed and published by Kian Schmalzl on GitHub.
 
 Embeds [raylib](https://github.com/raysan5/raylib) rendering library by Ramon Santamaria (zlib license).
 <br>Embeds [rlImGui](https://github.com/raylib-extras/rlImGui/tree/main) backend for raylib by Jeffery Myers (zlib license).
+<br>Embeds [dear imgui](https://github.com/ocornut/imgui) ui library by Omar Cornut (MIT license).
 <br>Embeds [rini](https://github.com/raysan5/rini) file reader by Ramon Santamaria (zlib license).
 <br>Uses [Roboto Mono](https://fonts.google.com/specimen/Roboto/license?categoryFilters=Sans+Serif:%2FSans%2F*) as an editor font designed by Christian Robertson, ParaType, Font Bureau.
 
