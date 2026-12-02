@@ -44,6 +44,8 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 
 ### Features
 
+</div>
+
 ### Getting Started
 
 ### How it works
@@ -55,18 +57,24 @@ Right now (and probably for quite a long time in the future as well), bouquet wi
 Also see [todo.txt](./docs/todo.txt) for more information about upcoming features already added to the feature queue.
 
 ### Releases & Changelogs
+Reading the changelogs is a good way to keep up to date with the things bouquet has to offer, and maybe will give you ideas of some features that you've been ignoring until now!
+<br> See: [changelogs.txt](./docs/changelogs.txt).
 
 ### Documentation
-Reading the docs is a good way to keep yourself updated about the current feature-set of the bouquet engine and runtime. View the docs [here](./docs/docs.md).
-<br><sub>I will try to always keep the docs updated to the current version. Looking at the [Changelogs](./docs/changelog.txt) is also always a good a idea to keep yourself updated.</sub>
+A fully fletched and decorated documentation about the bouquet editor and runtime are available [here](./docs/docs.md)
+<br><sub>I will try to always keep the docs updated to the current version. Looking at the [Changelogs](./docs/changelogs.txt) is also always a good a idea to keep yourself updated.</sub>
 
 ### Statistics
+For detailed and decorated runtime and engine statistics, view [statistics.txt](./docs/statistics.txt)
 
 ### Support & FAQ
+New here? For first-time users and users having trouble installing and working with bouquet,
+<br>See: [Getting Started](#getting-started) and [docs.md](./docs/docs.md) for many tutorials and references.
+<br>See: Changes in [changelog.txt](./docs/changelogs.txt)
+<br>See: [Issues](https://github.com/schmalzl/bouquet/issues) for open and closed issues other community members are having.
 
 ### Gallery
-
-</div>
+*coming soon*
 
 ### Credits
 Developed and published by Kian Schmalzl on GitHub.
