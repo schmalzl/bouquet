@@ -41,14 +41,29 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 
 
 ### The Pitch
+
 ### Features
+
 ### Getting Started
+
 ### How it works
+
 ### The Goal
+Right now (and probably for quite a long time in the future as well), bouquet will be more of a game maker rather than a fully fletched engine with maximised flexibility when it comes to creating games.
+<br>I am still a student in german high school with my A-Level exams coming up soon, so I wont be able to develop this project as actively as I would have wanted. bouquet will remain a free and open-source software for as long as I can support it.
+
+Also see [todo.txt](./docs/todo.txt) for more information about upcoming features already added to the feature queue.
+
 ### Releases & Changelogs
+
 ### Documentation
+Reading the docs is a good way to keep yourself updated about the current feature-set of the bouquet engine and runtime. View the docs [here](./docs/docs.md).
+<sub>I will try to always keep the docs updated to the current version. Looking at the [Changelogs](./docs/changelog.txt) is also always a good a idea to keep yourself updated.</sub>
+
 ### Statistics
+
 ### Support & FAQ
+
 ### Gallery
 
 </div>
