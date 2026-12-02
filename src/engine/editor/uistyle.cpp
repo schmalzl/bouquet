@@ -7,19 +7,13 @@ namespace EditorTheme {
 
         ImGuiStyle& style = ImGui::GetStyle();
 
-        // --------------------------------------------------
         // Dimensions
-        // --------------------------------------------------
-
         style.WindowPadding     = ImVec2(8.0f, 8.0f);
         style.FramePadding      = ImVec2(6.0f, 4.0f);
         style.ItemSpacing       = ImVec2(8.0f, 6.0f);
         style.ItemInnerSpacing  = ImVec2(4.0f, 4.0f);
 
-        // --------------------------------------------------
         // Rounding
-        // --------------------------------------------------
-
         style.WindowRounding    = 4.0f;
         style.ChildRounding     = 4.0f;
         style.FrameRounding     = 3.0f;
@@ -28,19 +22,14 @@ namespace EditorTheme {
         style.GrabRounding      = 3.0f;
         style.TabRounding       = 3.0f;
 
-        // --------------------------------------------------
         // Borders
-        // --------------------------------------------------
-
         style.WindowBorderSize  = 1.0f;
         style.ChildBorderSize   = 1.0f;
         style.PopupBorderSize   = 1.0f;
         style.FrameBorderSize   = 0.0f;
 
-        // --------------------------------------------------
-        // Colors
-        // --------------------------------------------------
 
+        // Colors
         ImVec4* colors = style.Colors;
 
         colors[ImGuiCol_Text]                  = ImVec4(0.90f, 0.90f, 0.90f, 1.00f);
