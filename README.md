@@ -41,6 +41,9 @@ Bouquet is designed to provide a comprehensive set of built-in systems, includin
 
 
 ### The Pitch
+bouquet is a light-weight game making engine/tool designed for simplifying long and complex story-driven or data-heavy games like point&click adventures. It is capable of taking away most of the boiler-plate code for buttons, image loading and data management. the bouquet engine outputs a data file containing links for the bouquet runtime, which is static and comes pre-compiled.
+
+It favors simplicity and productivity toward this goal and lacks certain features commonly found in more high-level engines and game makers. It is particularly suited to build for windows and macOS operating systems, Linux support is a passive WIP.
 
 ### Features
 
